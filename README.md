@@ -43,7 +43,7 @@ Platformda hiçbir tekil ilan veya kişisel veri yayınlanmaz; yalnızca kamuya 
 
 <img width="1901" height="906" alt="image" src="https://github.com/user-attachments/assets/1fa56917-757d-4857-ba73-6c2aeb051b96" />
 
-<img width="1896" height="906" alt="image" src="https://github.com/user-attachments/assets/1383d7a4-a1e1-44b9-bda6-ccf83aba70a6" />
+<img width="1896" height="908" alt="image" src="https://github.com/user-attachments/assets/0b16f2cb-8610-4ace-bcd7-2fe8bb1420b3" />
 
 <img width="1896" height="907" alt="image" src="https://github.com/user-attachments/assets/74ac002b-5a73-4276-9306-afe222015974" />
 
